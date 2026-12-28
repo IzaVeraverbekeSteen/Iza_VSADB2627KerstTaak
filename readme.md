@@ -27,7 +27,20 @@ if (a > b) {
 
 > > maak dit voor elk van onderstaande vergelijkingen of lussen
 
-if/else
+IF/ELSE
+
+uitleg:
+    Als dan en doe iets anders als dit niet zo is.
+
+syntax:
+    if(condition){uitgevoerde code}
+    else(condition){uitgevoerde code}
+
+uitleg:
+    
+
+
+
 
 if/else if / else
 
@@ -84,6 +97,11 @@ voorbeeldcode:
 
 
 do while
+
+
+
+
+
 
 break
 
