@@ -31,9 +31,57 @@ if/else
 
 if/else if / else
 
-for
 
-while
+
+
+FOR
+
+uitleg:
+    als je weet vooraf dat je iets veel moet herhalen.
+
+
+syntax:
+    for (initialisatie; conditie; stap) {uitgevoerde code}
+
+uitleg:
+    zolang de waarde true blijft, blijft de lus doorgaan.
+
+voorbeeldcode:
+
+    for (let i = 0; i < 5; i++) {
+    console.log(i);
+    
+    }
+
+
+
+
+
+
+WHILE
+
+uitleg:
+    blijft de code herhalen zolang de waarde true blijft.
+
+syntax:
+    while(condition){uitgevoerde code}
+
+uitleg:
+    als de condition van de waarde true blijft, krijg je de waarde. 
+
+voorbeeldcode:
+    let afteller = 5
+
+    while (afteller > 0) {
+    console.log(afteller);afteller--
+    
+    }
+
+
+
+
+
+
 
 do while
 
