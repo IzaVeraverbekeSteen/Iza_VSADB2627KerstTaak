@@ -37,12 +37,64 @@ syntax:
     else(condition){uitgevoerde code}
 
 uitleg:
+    hij voert het uit als het true is
+
+voorbeeldcode:
+    let getal = 6
+
+    if (getal >= 5) {
+    console.log("Je bent geslaagd");
+    }
+    else{
+    console.log("Je bent niet geslaagd");
     
+    }
 
 
 
 
-if/else if / else
+
+
+
+IF/ELSE IF/ ELSE
+
+uitleg:
+     als de code dit is dan doe dit, zo niet doe dit en anders doe je gewoon dit.
+
+syntax:
+    
+    if (condition) {
+    uitgevoerde code
+    
+    }
+    else if (condition) {
+    uitgevoerde code
+    
+    }
+    else{
+    uitgevoerde code
+    }
+
+uitleg:
+    Hij kijkt naar de condition die geldt voor hem.
+
+voorbeeldcode:
+    let getal = 1
+
+    if (getal > 5) {
+    console.log("HET IS GROTER DAN 5");
+    
+    }
+    else if (getal < 5) {
+    console.log("HET IS KLEINER DAN 5");
+    
+    }
+    else{
+    console.log("HET IS GELIJK AAN 5");
+    
+    }
+
+
 
 
 
