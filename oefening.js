@@ -1,14 +1,11 @@
-let getal = 1
 
-if (getal > 5) {
-    console.log("HET IS GROTER DAN 5");
+for (i = 0; i < 5; i++) {
     
+if (i === 3) {
+   console.log("HET GETAL IS 3");
+   break;
 }
-else if (getal < 5) {
-    console.log("HET IS KLEINER DAN 5");
-    
-}
-else{
-    console.log("HET IS GELIJK AAN 5");
-    
+
+console.log(i);
+
 }

@@ -148,16 +148,88 @@ voorbeeldcode:
 
 
 
-do while
+
+DO WHILE
+
+uitleg: doe dit terwijl je ook dit doet. Code wordt altijd minimaal één keer uitgevoerd.
+
+syntax:
+do{
+    code
+}
+while(condition);
+
+uitleg:
+    de code wordt minimaal 1 keer afgedrukt ook al is de condition false.
+
+voorbeeldcode:
+   let getal = 5
+
+    do {
+    console.log("getal is gelijk aan 5");
+    
+    } while (getal < 5);
 
 
 
 
 
 
-break
 
-Continue
+
+
+BREAK
+
+uitleg:
+     direct stoppen
+
+syntax:
+    if (condition) {
+    
+    };
+    break;
+
+uitleg: 
+    de lus stopt
+
+voorbeeldcode:
+    for (i = 0; i < 5; i++) {
+    
+if (i === 3) {
+   console.log("HET GETAL IS 3");
+   break;
+}
+
+console.log(i);
+
+}
+
+
+
+
+
+
+CONTINUE
+
+uitleg: stap overslaan
+
+syntax:
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Doorheen het eerste trim. heb je verschillende reeksen van oefeningen gekregen. Maak deze opnieuw
 
