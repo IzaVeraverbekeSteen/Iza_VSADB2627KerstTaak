@@ -184,6 +184,7 @@ uitleg:
      direct stoppen
 
 syntax:
+    for(...)
     if (condition) {
     
     };
@@ -211,10 +212,32 @@ console.log(i);
 
 CONTINUE
 
-uitleg: stap overslaan
+uitleg: 
+    stap overslaan
 
 syntax:
-    
+    for(...)
+    if(condition){
+
+    };
+    continue;
+
+uitleg:
+    Met continue ga je naar de volgende ronde en slaat de huidige ronde over.
+
+voorbeeldcode:
+
+
+for (i = 0; i < 5; i++) {
+
+if (i === 3) {
+    continue
+}
+console.log(i);
+
+}
+
+
 
 
 
